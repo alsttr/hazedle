@@ -3364,5 +3364,23 @@
    "west": "Tuas Checkpoint",
    "central": "Sin Ming (Midview City)"
   }
+ },
+ {
+  "id": "2026-12-04-08",
+  "readingAt": "2026-12-04T08:00:00+08:00",
+  "pm25": {
+   "north": 7,
+   "south": 7,
+   "east": 9,
+   "west": 8,
+   "central": 8
+  },
+  "places": {
+   "north": "Woodlands Causeway",
+   "south": "Sentosa Gateway, towards Mount Faber",
+   "east": "Changi Sailing Club",
+   "west": "Tuas Checkpoint",
+   "central": "Sin Ming (Midview City)"
+  }
  }
 ]
