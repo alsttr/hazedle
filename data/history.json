@@ -3436,5 +3436,23 @@
    "west": "Tuas Second Link",
    "central": "Camera offline"
   }
+ },
+ {
+  "id": "2026-12-05-08",
+  "readingAt": "2026-12-05T08:00:00+08:00",
+  "pm25": {
+   "north": 14,
+   "south": 20,
+   "east": 29,
+   "west": 9,
+   "central": 27
+  },
+  "places": {
+   "north": "Woodlands Checkpoint",
+   "south": "Sentosa Gateway, towards Mount Faber",
+   "east": "Changi Sailing Club",
+   "west": "Tuas Second Link",
+   "central": "Camera offline"
+  }
  }
 ]
