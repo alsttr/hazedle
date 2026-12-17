@@ -4282,5 +4282,23 @@
    "west": "Tuas Checkpoint",
    "central": "Sin Ming (Midview City)"
   }
+ },
+ {
+  "id": "2026-12-17-08",
+  "readingAt": "2026-12-17T08:00:00+08:00",
+  "pm25": {
+   "north": 10,
+   "south": 6,
+   "east": 9,
+   "west": 6,
+   "central": 8
+  },
+  "places": {
+   "north": "Woodlands Causeway",
+   "south": "Sentosa Gateway, towards Mount Faber",
+   "east": "Camera offline",
+   "west": "Tuas Second Link",
+   "central": "Sin Ming (Midview City)"
+  }
  }
 ]
