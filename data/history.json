@@ -5200,5 +5200,23 @@
    "west": "Tuas Checkpoint",
    "central": "Sin Ming (Midview City)"
   }
+ },
+ {
+  "id": "2026-12-30-00",
+  "readingAt": "2026-12-30T00:00:00+08:00",
+  "pm25": {
+   "north": 14,
+   "south": 6,
+   "east": 13,
+   "west": 7,
+   "central": 7
+  },
+  "places": {
+   "north": "Camera offline",
+   "south": "Camera offline",
+   "east": "Camera offline",
+   "west": "Tuas Second Link",
+   "central": "Sin Ming (Midview City)"
+  }
  }
 ]
